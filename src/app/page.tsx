@@ -604,7 +604,7 @@ export default function DemoPage() {
           {/* Header */}
           <div style={{ textAlign: 'center', marginBottom: 20 }}>
             <h1 style={{ fontSize: 34, fontWeight: 800, letterSpacing: '-0.03em', marginBottom: 6 }}>Framemate</h1>
-            <p style={{ fontSize: 14, color: '#888', lineHeight: 1.5 }}>자연어 한 줄로 Figma 스크린을 생성하는 AI 에이전트 플러그인</p>
+            <p style={{ fontSize: 14, color: '#888', lineHeight: 1.5 }}>디자인 시스템을 기반으로 프롬프트 입력만으로 Figma 화면을 자동 생성하는 AI 에이전트 플러그인</p>
           </div>
 
           {/* Step indicator */}
